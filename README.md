@@ -171,3 +171,4 @@ docker run -p 8000:8000 predictiq-ai
 ## 9. Academic Attribution
 
 This project was built from scratch by **Naren Karthick** for **THIRANX Data Science Internship Task 02**. All machine learning pipelines, cross-validation metrics, confusion matrices, and interactive predictions are computed genuinely without fabricated data or third-party paid APIs.
+live webdite URL:https://predictiq-ai.onrender.com/
